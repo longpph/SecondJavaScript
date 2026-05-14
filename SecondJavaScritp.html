@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bài thực hành số 2 nhúng JavaScript</title>
+    </head>
+    <body>
+        <h2>Bài tập 1: Chèn mã JavaScript vào thẻ button</h2>
+        <div id="bt1"></div>
+        <button onclick="document.getElementById('bt1').innerHTML='Hello World'">Click vô đây để hiển thị</button>
+        <hr>
+
+        <h2>Bài tập 2: Bài tập sử dụng thẻ script</h2>
+        <div id="bt2"></div>
+        <button onclick="thescript()">Click vô đây để hiển thị</button>
+
+        <h2>Bài tập 3: Bài tập nhúng JavaScript với file riêng</h2>
+        <div id="bt3"></div>
+        <button onclick="filescript()">Click vô đây để hiển thị</button>
+
+        <script>
+            function thescript(){
+                document.getElementById("bt2").innerHTML="Hello world";
+            }
+        </script>
+        <script src="SecondJavaScript.js"></script>
+    </body>
+</html>
